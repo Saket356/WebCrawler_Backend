@@ -1,8 +1,7 @@
 import express from "express";
-import { crawlWebsite } from "../controllers/crawlController.js";
+import { crawlWebsiteController } from "../controllers/crawlController.js";
 
 const router = express.Router();
 
-router.post("/crawl", crawlWebsite);
-
+router.post("/crawl", crawlWebsiteController);
 export default router;
